@@ -1,0 +1,13 @@
+{
+  "name": "KANO",
+  "symbol": "KNO",
+  "description": "KANO utility token on Solana.",
+  "image": "https://raw.githubusercontent.com/fafatofeha/kano-assets/refs/heads/main/logo.png",
+  "attributes": [],
+  "properties": {
+    "category": "image",
+    "files": [
+      { "uri": "https://raw.githubusercontent.com/fafatofeha/kano-assets/refs/heads/main/logo.png", "type": "image/png" }
+    ]
+  }
+}
